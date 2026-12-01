@@ -467,30 +467,6 @@ h1, h2, h3 { font-family: var(--font-heading); }
   .section-title { font-size: 2rem; }
 }
 
-  /* hide links*/
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 69px;
-    left: 0;
-    width: 100%;
-    flex-direction: column;
-    gap: 0;
-    background-color: var(--maroon-dark);
-    text-align: center;
-  }
-
-  .nav-links li { border-top: 1px solid rgba(201, 166, 107, 0.25); }
-  .nav-links a  { display: block; padding: 16px; border-bottom: none; }
-
-  .menu-toggle:checked ~ .nav-links { display: flex; }
-
-  .profile-pic { width: 220px; height: 220px; }
-  .hero-text h1 { font-size: 2.3rem; }
-  .section { padding: 60px 18px; }
-  .section-title { font-size: 2rem; }
-}
-
 /* ---------- MINION ---------- */
 .footer-minion {
   width: 90px;

@@ -98,9 +98,6 @@ h1, h2, h3 { font-family: var(--font-heading); }
   border-bottom-color: var(--gold);
 }
 
-.menu-toggle { display: none; }
-.menu-icon   { display: none; cursor: pointer; }
-
 /* ---------- HOME ---------- */
 .hero {
   min-height: calc(100vh - 69px);
@@ -367,10 +364,9 @@ h1, h2, h3 { font-family: var(--font-heading); }
 .section-dark .section-subtitle { color: var(--latte); }
 
 .contact-wrap {
-  display: grid;
-  grid-template-columns: 1fr 1.3fr;
-  gap: 40px;
-  align-items: start;
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: center;
 }
 
 .contact-info h3 {
@@ -462,19 +458,14 @@ h1, h2, h3 { font-family: var(--font-heading); }
 
 /* phones */
 @media (max-width: 640px) {
-  /* Show hamburger icon */
-  .menu-icon {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-  }
+  .nav-links { gap: 14px; }
+  .nav-links a { font-size: 0.75rem; letter-spacing: 1px; }
 
-  .menu-icon span {
-    width: 26px;
-    height: 3px;
-    background-color: var(--gold);
-    border-radius: 3px;
-  }
+  .profile-pic { width: 220px; height: 220px; }
+  .hero-text h1 { font-size: 2.3rem; }
+  .section { padding: 60px 18px; }
+  .section-title { font-size: 2rem; }
+}
 
   /* hide links*/
   .nav-links {
